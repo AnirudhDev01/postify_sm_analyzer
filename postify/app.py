@@ -1,4 +1,5 @@
 import gradio as gr
+import os
 from postify.pipeline import analyze_post
 
 SAMPLE_POSTS = [
