@@ -1,0 +1,23 @@
+[project]
+name = "social-media-post-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.170.8",
+    "gradio>=6.34.0",
+    "langchain>=1.7.1",
+    "langchain-google-genai>=4.6.1",
+    "langfuse>=5.4.0",
+    "modal>=1.7.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "redis>=8.2.1",
+]
+[tool.uv]
+package = true
+[project.scripts]
+postify = "postify.app:demo.launch"
+[tool.setuptools.packages.find]
+include = ["postify*"]
