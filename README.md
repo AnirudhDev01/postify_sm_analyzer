@@ -56,7 +56,6 @@ social_media_post_analyzer/
 ├── scripts/                 # evaluate.py, upload_langfuse.py, convert_data.py
 ├── data/                    # golden_posts.jsonl (12 curated social media test posts)
 ├── notebooks/               # Original Colab prototyping notebook
-├── docs/                    # Architecture, testing, and labelling rules
 ├── .env.example             # Environment variable template
 ├── pyproject.toml           # Dependencies & `uv run postify` entry point
 ├── uv.lock                  # Locked dependency versions
@@ -68,7 +67,7 @@ social_media_post_analyzer/
 ### Local Setup (with `uv`)
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/AnirudhDev01/postify.git](https://github.com/AnirudhDev01/postify.git)
+   git clone [https://github.com/AnirudhDev01/postify_sm_analyzer.git](https://github.com/AnirudhDev01/postify_sm_analyzer.git)
    cd postify
    ```
 2. **Install dependencies and register the CLI shortcut**
@@ -109,7 +108,7 @@ social_media_post_analyzer/
 - **Cloud-Ready Port Binding:** `postify/app.py` binds to `0.0.0.0` and reads `PORT` from the environment (`7860` locally, injected automatically on Render).
 
 ## Deployment / Demo Link
-<!-- - **Live App (Render):** Add your live `https://<your-app>.onrender.com` URL here after deploying. -->
+- **Live App (Render):** Add your live `https://postify-sm-analyzer.onrender.com/`.
 - **Render Settings:**
   - **Build Command:** `pip install -r requirements.txt`
   - **Start Command:** `python -m postify.app`
