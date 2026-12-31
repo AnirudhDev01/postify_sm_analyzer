@@ -108,7 +108,7 @@ social_media_post_analyzer/
 - **Cloud-Ready Port Binding:** `postify/app.py` binds to `0.0.0.0` and reads `PORT` from the environment (`7860` locally, injected automatically on Render).
 
 ## Deployment / Demo Link
-- **Live App (Render):** Add your live `https://postify-sm-analyzer.onrender.com/`.
+- **Live App (Render):** `https://postify-sm-analyzer.onrender.com/`.
 - **Render Settings:**
   - **Build Command:** `pip install -r requirements.txt`
   - **Start Command:** `python -m postify.app`
